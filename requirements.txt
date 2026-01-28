@@ -1,0 +1,10 @@
+librosa>=0.10.0
+# madmom>=0.16.1  # Optional - kann auf Windows Probleme haben, wird automatisch als Fallback verwendet
+# spleeter>=2.1.0  # Optional - nicht kompatibel mit Python 3.12, Fallback-Methode wird verwendet
+numpy>=1.24.0
+scipy>=1.10.0
+soundfile>=0.12.0
+pydub>=0.25.1
+# tensorflow>=2.10.0  # Nur benötigt wenn Spleeter verwendet wird
+ffmpeg-python>=0.2.0
+matplotlib>=3.7.0
